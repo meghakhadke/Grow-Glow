@@ -2,56 +2,57 @@ import { Link } from 'react-router-dom';
 import { useState, useEffect } from 'react';
 
 export default function HomePage() {
-  const [featuredPlants, setFeaturedPlants] = useState([
-    {
-      id: 1,
-      name: 'Monstera Deliciosa',
-      category: 'Indoor',
-      price: 1499,
-      image: 'https://image.izettle.com/product/800x800/JKo9XCc6EemMfAZPhI1_dQ-qDNVMHT8EeqHJnZPdZXx5g.jpeg',
-      description: 'The Swiss Cheese Plant, known for its unique leaf holes and easy care.',
-    },
-    {
-      id: 2,
-      name: 'Lavender',
-      category: 'Outdoor',
-      price: 350,
-      image: 'https://api.a0.dev/assets/image?text=Lavender%20Plant%20with%20purple%20flowers&aspect=1:1',
-      description: 'Fragrant herb with beautiful purple blooms, perfect for gardens.',
-    },
-    {
-      id: 3,
-      name: 'Snake Plant',
-      category: 'Indoor',
-      price: 795,
-      image: 'https://api.a0.dev/assets/image?text=Snake%20Plant%20with%20tall%20green%20leaves&aspect=1:1',
-      description: 'Air-purifying, low-maintenance plant that thrives in any light condition.',
-    },
-    {
-      id: 4,
-      name: 'Lucky Bamboo',
-      category: 'Indoor',
-      price: 999,
-      image: 'https://www.chhajedgarden.com/cdn/shop/products/SDL672333580_1386595028_image3-a4745_1200x1405.jpg?v=1619513058',
-      description: 'Brings good luck, purifies air, and thrives in water with minimal care – perfect for home or office.',
-    },
-    {
-      id: 5,
-      name: 'Money Plant',
-      category: 'Indoor',
-      price: 99,
-      image: 'https://i1.fnp.sg/images/pr/x/v20201015001442/beautiful-classic-money-plant_2.jpg',
-      description: 'Green charm for your space – purifies air, spreads good vibes, and needs minimal care.',
-    },
-    {
-      id: 6,
-      name: 'Dracaena Reflexa',
-      category: 'Outdoor',
-      price: 899,
-      image: 'https://apollointeriors.com/wp-content/uploads/2019/05/spider-plant.jpg',
-      description: 'the Song of India adds a vibrant touch of tropical elegance to any space with zero fuss.',
-    },
-  ]);
+const [featuredPlants, setFeaturedPlants] = useState([
+  {
+    id: 1,
+    name: 'Monstera Deliciosa',
+    category: 'Indoor',
+    price: 1499,
+    image: '/Monstera_Deliciosa.webp',
+    description: 'The Swiss Cheese Plant, known for its unique leaf holes and easy care.',
+  },
+  {
+    id: 2,
+    name: 'Lavender',
+    category: 'Outdoor',
+    price: 350,
+    image: '/Lavender.webp',
+    description: 'Fragrant herb with beautiful purple blooms, perfect for gardens.',
+  },
+  {
+    id: 3,
+    name: 'Snake Plant',
+    category: 'Indoor',
+    price: 795,
+    image: '/Snake Plant.webp',
+    description: 'Air-purifying, low-maintenance plant that thrives in any light condition.',
+  },
+  {
+    id: 4,
+    name: 'Lucky Bamboo',
+    category: 'Indoor',
+    price: 999,
+    image: '/Lucky Bamboo.jpg',
+    description: 'Brings good luck, purifies air, and thrives in water with minimal care – perfect for home or office.',
+  },
+  {
+    id: 5,
+    name: 'Money Plant',
+    category: 'Indoor',
+    price: 99,
+    image: '/Money Plant.webp',
+    description: 'Green charm for your space – purifies air, spreads good vibes, and needs minimal care.',
+  },
+  {
+    id: 6,
+    name: 'Dracaena Reflexa',
+    category: 'Outdoor',
+    price: 899,
+    image: '/Dracaena Reflexa.webp',
+    description: 'The Song of India adds a vibrant touch of tropical elegance to any space with zero fuss.',
+  },
+]);
+
 
   return (
     <div>
@@ -60,7 +61,8 @@ export default function HomePage() {
         <div className="absolute inset-0 bg-black opacity-30"></div>
         <div 
           className="relative h-96 md:h-[500px] flex items-center justify-center bg-cover bg-center"
-          style={{ backgroundImage: `url('https://images.finegardening.com/app/uploads/2024/08/07170117/GPOD-Hu-pink-and-purple.jpg')` }}
+          style={{ backgroundImage: "url('/HomePageImg.webp')" }}
+
         >
           <div className="text-center px-4 max-w-3xl mx-auto">
             <h1 className="text-3xl md:text-5xl font-bold mb-4">Welcome to Green Haven</h1>

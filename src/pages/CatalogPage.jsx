@@ -8,7 +8,7 @@ export default function CatalogPage() {
       name: 'Monstera Deliciosa',
       category: 'Indoor',
       price: 2590,
-      image: 'https://api.a0.dev/assets/image?text=Monstera%20Deliciosa%20Plant%20with%20large%20green%20leaves&aspect=1:1',
+      image: 'public\\Monstera_Deliciosa.webp',
       description: 'The Swiss Cheese Plant, known for its unique leaf holes and easy care.',
     },
     {
@@ -16,7 +16,7 @@ export default function CatalogPage() {
       name: 'Lavender',
       category: 'Outdoor',
       price: 350,
-      image: 'https://api.a0.dev/assets/image?text=Lavender%20Plant%20with%20purple%20flowers&aspect=1:1',
+      image: 'public\\Lavender.webp',
       description: 'Fragrant herb with beautiful purple blooms, perfect for gardens.',
     },
     {
@@ -24,7 +24,7 @@ export default function CatalogPage() {
       name: 'Snake Plant',
       category: 'Indoor',
       price: 795,
-      image: 'https://api.a0.dev/assets/image?text=Snake%20Plant%20with%20tall%20green%20leaves&aspect=1:1',
+      image: 'public\\Snake Plant.webp',
       description: 'Air-purifying, low-maintenance plant that thrives in any light condition.',
     },
     {
@@ -32,7 +32,7 @@ export default function CatalogPage() {
       name: 'Fiddle Leaf Fig',
       category: 'Indoor',
       price: 3317,
-      image: 'https://api.a0.dev/assets/image?text=Fiddle%20Leaf%20Fig%20with%20large%20violin-shaped%20leaves&aspect=1:1',
+      image: 'public\\Fiddle Leaf Fig.webp',
       description: 'Popular houseplant with large, violin-shaped leaves that add drama to any space.',
     },
     {
@@ -40,7 +40,7 @@ export default function CatalogPage() {
       name: 'Rosemary',
       category: 'Herb',
       price: 776,
-      image: 'https://api.a0.dev/assets/image?text=Rosemary%20herb%20plant%20with%20needle-like%20leaves&aspect=1:1',
+      image: 'public\\Rosemary.webp',
       description: 'Aromatic herb with needle-like leaves, perfect for cooking and gardens.',
     },
     {
@@ -48,7 +48,7 @@ export default function CatalogPage() {
       name: 'Aloe Vera',
       category: 'Succulent',
       price: 302,
-      image: 'https://api.a0.dev/assets/image?text=Aloe%20Vera%20plant%20with%20thick%20spiky%20leaves&aspect=1:1',
+      image: 'public\\Aloe Vera.webp',
       description: 'Medicinal plant with thick, spiky leaves containing soothing gel.',
     },
     {
@@ -56,7 +56,7 @@ export default function CatalogPage() {
       name: 'Boston Fern',
       category: 'Indoor',
       price: 1985,
-      image: 'https://api.a0.dev/assets/image?text=Boston%20Fern%20with%20feathery%20fronds&aspect=1:1',
+      image: 'public\\Boston Fern.webp',
       description: 'Classic fern with feathery fronds that adds a touch of elegance.',
     },
     {
@@ -64,7 +64,7 @@ export default function CatalogPage() {
       name: 'Basil',
       category: 'Herb',
       price: 603,
-      image: 'https://api.a0.dev/assets/image?text=Basil%20herb%20plant%20with%20green%20leaves&aspect=1:1',
+      image: 'public\\Basil.webp',
       description: 'Essential culinary herb with aromatic leaves, easy to grow indoors or out.',
     },
     {
@@ -72,7 +72,7 @@ export default function CatalogPage() {
       name: 'Echeveria',
       category: 'Succulent',
       price: 641,
-      image: 'https://api.a0.dev/assets/image?text=Echeveria%20succulent%20with%20rosette%20formation&aspect=1:1',
+      image: 'public\\Echeveria.webp',
       description: 'Drought-resistant succulent with beautiful rosette formation.',
     },
   ]);

@@ -8,9 +8,9 @@ export default function BlogPage() {
       title: 'How to Care for Indoor Plants During Winter',
       excerpt: 'Learn the essential tips to keep your indoor plants thriving during the cold winter months.',
       date: 'July 10, 2025',
-      author: 'Riya Patil',
+      author: 'Riya',
       category: 'Indoor Plants',
-      image: 'https://api.a0.dev/assets/image?text=Indoor%20plants%20in%20winter%20with%20warm%20lighting&aspect=16:9',
+      image: 'public\\Article 1.webp',
       readTime: '5 min read',
     },
     {
@@ -18,9 +18,9 @@ export default function BlogPage() {
       title: 'Sustainable Gardening Practices for Beginners',
       excerpt: 'Discover eco-friendly gardening methods that help conserve resources and protect the environment.',
       date: 'July 5, 2025',
-      author: 'Ram Modi',
+      author: 'Ram Kumar',
       category: 'Sustainability',
-      image: 'https://api.a0.dev/assets/image?text=Sustainable%20garden%20with%20compost%20and%20rainwater%20collection&aspect=16:9',
+      image: 'public\\Article 2.webp',
       readTime: '8 min read',
     },
     {
@@ -30,7 +30,7 @@ export default function BlogPage() {
       date: 'June 28, 2025',
       author: 'Sophia',
       category: 'Herbs',
-      image: 'https://api.a0.dev/assets/image?text=Fresh%20herbs%20growing%20in%20garden%20pots&aspect=16:9',
+      image: 'public\\Article 3.webp',
       readTime: '6 min read',
     },
     {
@@ -40,7 +40,7 @@ export default function BlogPage() {
       date: 'June 20, 2025',
       author: 'Anju Sethi',
       category: 'Outdoor Plants',
-      image: 'https://api.a0.dev/assets/image?text=Drought-resistant%20garden%20with%20succulents%20and%20native%20plants&aspect=16:9',
+      image: 'public\\Article 4.webp',
       readTime: '7 min read',
     },
     {
@@ -50,7 +50,7 @@ export default function BlogPage() {
       date: 'June 15, 2025',
       author: 'Sumit Sharma',
       category: 'Specialty',
-      image: 'https://api.a0.dev/assets/image?text=Bonsai%20tree%20in%20ceramic%20pot%20on%20wooden%20table&aspect=16:9',
+      image: 'public\\Article 5.webp',
       readTime: '10 min read',
     },
     {
@@ -60,7 +60,7 @@ export default function BlogPage() {
       date: 'June 8, 2025',
       author: 'Megha Khadke',
       category: 'Sustainability',
-      image: 'https://api.a0.dev/assets/image?text=Compost%20bin%20with%20organic%20matter%20and%20garden%20tools&aspect=16:9',
+      image: 'public\\Article 6.webp',
       readTime: '9 min read',
     },
   ]);
@@ -89,7 +89,7 @@ export default function BlogPage() {
           <div className="md:flex">
             <div className="md:w-1/2">
               <img 
-                src="https://api.a0.dev/assets/image?text=Person%20gardening%20with%20eco-friendly%20tools%20and%20organic%20soil&aspect=4:3" 
+                src="public\Article.webp" 
                 alt="Featured Article" 
                 className="w-full h-64 md:h-full object-cover"
               />
