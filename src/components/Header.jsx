@@ -10,7 +10,7 @@ export default function Header() {
         <div className="flex items-center justify-between">
           {/* Logo */}
           <Link to="/" className="flex items-center">
-            <span className="text-2xl font-bold text-green-800">Green Haven</span>
+            <span className="text-2xl font-bold text-green-800">Grow & Glow</span>
             <span className="ml-2 hidden md:inline text-sm text-green-600">Eco-Friendly Plant Nursery</span>
           </Link>
 

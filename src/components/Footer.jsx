@@ -7,7 +7,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* About */}
           <div>
-            <h3 className="text-lg font-semibold mb-4">About Green Haven</h3>
+            <h3 className="text-lg font-semibold mb-4">About Grow & Glow</h3>
             <p className="text-green-100 text-sm">
               We are committed to providing eco-friendly plants and gardening solutions
               that promote sustainability and environmental consciousness.
@@ -41,7 +41,7 @@ export default function Footer() {
                 <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 mr-2 mt-0.5 text-green-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                 </svg>
-                <span className="text-green-100">contact@greenhaven.com</span>
+                <span className="text-green-100">contact@GrowandGlow.com</span>
               </li>
               <li className="flex items-start">
                 <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 mr-2 mt-0.5 text-green-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -73,7 +73,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-green-800 mt-8 pt-6 text-center text-sm text-green-200">
-          <p>&copy; {new Date().getFullYear()} Green Haven. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Grow & Glow. All rights reserved.</p>
         </div>
       </div>
     </footer>

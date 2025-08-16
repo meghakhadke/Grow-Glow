@@ -65,7 +65,7 @@ const [featuredPlants, setFeaturedPlants] = useState([
 
         >
           <div className="text-center px-4 max-w-3xl mx-auto">
-            <h1 className="text-3xl md:text-5xl font-bold mb-4">Welcome to Green Haven</h1>
+            <h1 className="text-3xl md:text-5xl font-bold mb-4">Welcome to Grow & Glow</h1>
             <p className="text-lg md:text-xl mb-8">Your eco-friendly plant nursery with sustainable gardening solutions</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link 
@@ -91,7 +91,7 @@ const [featuredPlants, setFeaturedPlants] = useState([
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="text-2xl md:text-3xl font-bold text-green-800 mb-6">Our Eco Philosophy</h2>
             <p className="text-gray-700 mb-8">
-              At Green Haven, we believe in sustainable gardening practices that nurture both plants and our planet. 
+              At Grow & Glow, we believe in sustainable gardening practices that nurture both plants and our planet. 
               Our nursery specializes in locally-grown, organic plants that thrive in your environment while minimizing 
               ecological impact. From seed to soil, we prioritize eco-friendly methods at every step.
             </p>
